@@ -1,0 +1,16 @@
+# policies.txt
+
+## Kebijakan Privasi Perusahaan ABC
+Perusahaan ABC berkomitmen untuk melindungi privasi data pengguna. Kami mengumpulkan informasi pribadi yang Anda berikan secara sukarela, seperti nama, alamat email, dan detail pembayaran. Data ini digunakan semata-mata untuk memproses pesanan Anda dan meningkatkan pengalaman layanan kami. Kami tidak akan membagikan data Anda kepada pihak ketiga tanpa persetujuan eksplisit Anda, kecuali jika diwajibkan oleh hukum. Pengguna memiliki hak untuk mengakses, mengoreksi, atau menghapus data pribadi mereka kapan saja. Kami menggunakan enkripsi standar industri untuk melindungi transmisi data dan penyimpanan data saat istirahat (at rest).
+
+## Kebijakan Penggunaan Wajar
+Layanan kami dimaksudkan untuk penggunaan wajar dan non-komersial. Penggunaan otomatis atau berlebihan yang mengganggu stabilitas layanan bagi pengguna lain sangat dilarang. Aktivitas mencurigakan dapat mengakibatkan penangguhan akun sementara atau permanen tanpa pemberitahuan sebelumnya. Kebijakan ini dapat diperbarui secara berkala, dan pengguna disarankan untuk meninjaunya secara teratur.
+
+## Panduan Pengembalian Produk
+Pelanggan dapat mengembalikan sebagian besar produk dalam waktu 30 hari sejak tanggal pembelian untuk pengembalian dana penuh atau penukaran. Produk harus dalam kondisi asli dan menyertakan tanda terima pembelian asli. Produk elektronik tertentu mungkin memiliki kebijakan pengembalian yang berbeda, yang akan ditandai dengan jelas pada saat pembelian. Biaya pengiriman pengembalian ditanggung oleh pelanggan, kecuali jika produk yang diterima rusak atau salah.
+
+## Aturan Keamanan Jaringan Internal
+Semua karyawan wajib menggunakan kata sandi yang kuat dan unik untuk semua sistem internal. Kata sandi harus diubah setiap 90 hari dan tidak boleh dibagikan kepada rekan kerja. Akses ke data sensitif dibatasi berdasarkan peran (Role-Based Access Control - RBAC) dan diaudit secara rutin. Harap laporkan aktivitas jaringan yang mencurigakan segera kepada tim IT.
+
+## Kebijakan Cuti Karyawan
+Karyawan penuh waktu berhak atas 15 hari cuti tahunan berbayar dan 10 hari cuti sakit per tahun kalender. Permohonan cuti harus diajukan setidaknya dua minggu sebelumnya melalui portal HR online. Manajemen berhak menolak permintaan cuti selama periode puncak operasional untuk memastikan kelangsungan bisnis.
